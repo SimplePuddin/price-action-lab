@@ -1,0 +1,26 @@
+# Local market data, credentials and generated outputs
+veri_21/
+**/mt5_3yil/
+*.sqlite*
+*.db
+*.db-*
+*.log
+.env
+.env.*
+*.key
+*.pem
+__pycache__/
+*.pyc
+.venv/
+test_env/
+.temporary/
+dist/
+deneme/
+denetim/
+*.whl
+*.local.json
+Golge.json
+Deney_*.json
+Lab_*.json
+Kapanis*.csv
+kapanis*.csv

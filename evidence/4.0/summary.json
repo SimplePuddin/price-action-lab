@@ -1,0 +1,558 @@
+{
+  "V8_TAM": [
+    {
+      "n": 219,
+      "wins": 99,
+      "win_pct": 45.205479,
+      "mean_r": 0.089699,
+      "total_r": 19.644161,
+      "net_usd": 253.22,
+      "pf": 1.138238,
+      "max_drawdown_pct": 3.211603,
+      "gaps": 0,
+      "decision": "YENİ VERİDE SINANMALI",
+      "cost": 344.47,
+      "worst": 13,
+      "overshoot": 0,
+      "day_breach": 0,
+      "equity_dd": 3.41406,
+      "balance": 10253.22
+    },
+    [
+      {
+        "n": 219,
+        "wins": 99,
+        "win_pct": 45.205479,
+        "mean_r": 0.089699,
+        "total_r": 19.644161,
+        "net_usd": 253.22,
+        "pf": 1.138238,
+        "max_drawdown_pct": 3.211603,
+        "gaps": 0,
+        "decision": "YENİ VERİDE SINANMALI",
+        "cost": 344.47,
+        "worst": 13,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 3.41406,
+        "balance": 10253.22
+      },
+      {
+        "n": 133,
+        "wins": 56,
+        "win_pct": 42.105263,
+        "mean_r": 0.045441,
+        "total_r": 6.043642,
+        "net_usd": -16.43,
+        "pf": 0.984816,
+        "max_drawdown_pct": 1.732425,
+        "gaps": 0,
+        "decision": "ELE",
+        "cost": 224.22,
+        "worst": 12,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.9678,
+        "balance": 9983.57
+      },
+      {
+        "n": 84,
+        "wins": 34,
+        "win_pct": 40.47619,
+        "mean_r": -0.012322,
+        "total_r": -1.035016,
+        "net_usd": -89.17,
+        "pf": 0.882845,
+        "max_drawdown_pct": 1.995411,
+        "gaps": 0,
+        "decision": "ELE",
+        "cost": 163.54,
+        "worst": 9,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 2.10629,
+        "balance": 9910.83
+      }
+    ],
+    {
+      "n": 211,
+      "wins": 95,
+      "win_pct": 45.023697,
+      "mean_r": 0.090397,
+      "total_r": 19.073748,
+      "net_usd": 239.94,
+      "pf": 1.137539,
+      "max_drawdown_pct": 3.211603,
+      "gaps": 0,
+      "decision": "YENİ VERİDE SINANMALI",
+      "cost": 330.78,
+      "worst": 13,
+      "overshoot": 0,
+      "day_breach": 0
+    }
+  ],
+  "V8_K12": [
+    {
+      "n": 149,
+      "wins": 63,
+      "win_pct": 42.281879,
+      "mean_r": 0.006448,
+      "total_r": 0.960793,
+      "net_usd": -18.86,
+      "pf": 0.984287,
+      "max_drawdown_pct": 3.028238,
+      "gaps": 0,
+      "decision": "ELE",
+      "cost": 212.01,
+      "worst": 11,
+      "overshoot": 0,
+      "day_breach": 0,
+      "equity_dd": 3.37579,
+      "balance": 9981.14
+    },
+    [
+      {
+        "n": 149,
+        "wins": 63,
+        "win_pct": 42.281879,
+        "mean_r": 0.006448,
+        "total_r": 0.960793,
+        "net_usd": -18.86,
+        "pf": 0.984287,
+        "max_drawdown_pct": 3.028238,
+        "gaps": 0,
+        "decision": "ELE",
+        "cost": 212.01,
+        "worst": 11,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 3.37579,
+        "balance": 9981.14
+      },
+      {
+        "n": 93,
+        "wins": 37,
+        "win_pct": 39.784946,
+        "mean_r": -0.01442,
+        "total_r": -1.341032,
+        "net_usd": -81.245,
+        "pf": 0.876194,
+        "max_drawdown_pct": 2.103035,
+        "gaps": 0,
+        "decision": "ELE",
+        "cost": 138.19,
+        "worst": 10,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 2.16658,
+        "balance": 9918.755
+      },
+      {
+        "n": 57,
+        "wins": 24,
+        "win_pct": 42.105263,
+        "mean_r": 0.005421,
+        "total_r": 0.308972,
+        "net_usd": -36.58,
+        "pf": 0.929423,
+        "max_drawdown_pct": 1.331834,
+        "gaps": 0,
+        "decision": "ELE",
+        "cost": 116.92,
+        "worst": 8,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.43854,
+        "balance": 9963.42
+      }
+    ],
+    {
+      "n": 142,
+      "wins": 60,
+      "win_pct": 42.253521,
+      "mean_r": 0.006525,
+      "total_r": 0.926612,
+      "net_usd": -20.47,
+      "pf": 0.981635,
+      "max_drawdown_pct": 3.028238,
+      "gaps": 0,
+      "decision": "ELE",
+      "cost": 200.54,
+      "worst": 11,
+      "overshoot": 0,
+      "day_breach": 0
+    }
+  ],
+  "ELMA_TREND": [
+    {
+      "n": 56,
+      "wins": 30,
+      "win_pct": 53.571429,
+      "mean_r": 0.331503,
+      "total_r": 18.564191,
+      "net_usd": 423.99,
+      "pf": 1.860003,
+      "max_drawdown_pct": 1.110185,
+      "gaps": 0,
+      "decision": "YENİ VERİDE SINANMALI",
+      "cost": 108.04,
+      "worst": 5,
+      "overshoot": 0,
+      "day_breach": 0,
+      "equity_dd": 1.42321,
+      "balance": 10423.99
+    },
+    [
+      {
+        "n": 56,
+        "wins": 30,
+        "win_pct": 53.571429,
+        "mean_r": 0.331503,
+        "total_r": 18.564191,
+        "net_usd": 423.99,
+        "pf": 1.860003,
+        "max_drawdown_pct": 1.110185,
+        "gaps": 0,
+        "decision": "YENİ VERİDE SINANMALI",
+        "cost": 108.04,
+        "worst": 5,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.42321,
+        "balance": 10423.99
+      },
+      {
+        "n": 35,
+        "wins": 19,
+        "win_pct": 54.285714,
+        "mean_r": 0.283059,
+        "total_r": 9.907069,
+        "net_usd": 236.565,
+        "pf": 1.793297,
+        "max_drawdown_pct": 1.03168,
+        "gaps": 0,
+        "decision": "YENİ VERİDE SINANMALI",
+        "cost": 73.81,
+        "worst": 5,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.35902,
+        "balance": 10236.565
+      },
+      {
+        "n": 26,
+        "wins": 15,
+        "win_pct": 57.692308,
+        "mean_r": 0.336514,
+        "total_r": 8.749362,
+        "net_usd": 192.26,
+        "pf": 2.008815,
+        "max_drawdown_pct": 0.97037,
+        "gaps": 0,
+        "decision": "YETERSİZ ÖRNEKLEM (N<30)",
+        "cost": 57.72,
+        "worst": 5,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.44821,
+        "balance": 10192.26
+      }
+    ],
+    {
+      "n": 53,
+      "wins": 28,
+      "win_pct": 52.830189,
+      "mean_r": 0.297679,
+      "total_r": 15.776983,
+      "net_usd": 365.44,
+      "pf": 1.776755,
+      "max_drawdown_pct": 1.110185,
+      "gaps": 0,
+      "decision": "YENİ VERİDE SINANMALI",
+      "cost": 102.12,
+      "worst": 5,
+      "overshoot": 0,
+      "day_breach": 0
+    }
+  ],
+  "LIMON_KIRILIM": [
+    {
+      "n": 39,
+      "wins": 18,
+      "win_pct": 46.153846,
+      "mean_r": 0.00976,
+      "total_r": 0.380641,
+      "net_usd": -41.71,
+      "pf": 0.869108,
+      "max_drawdown_pct": 1.178566,
+      "gaps": 0,
+      "decision": "ELE",
+      "cost": 47.36,
+      "worst": 4,
+      "overshoot": 0,
+      "day_breach": 0,
+      "equity_dd": 1.30573,
+      "balance": 9958.29
+    },
+    [
+      {
+        "n": 39,
+        "wins": 18,
+        "win_pct": 46.153846,
+        "mean_r": 0.00976,
+        "total_r": 0.380641,
+        "net_usd": -41.71,
+        "pf": 0.869108,
+        "max_drawdown_pct": 1.178566,
+        "gaps": 0,
+        "decision": "ELE",
+        "cost": 47.36,
+        "worst": 4,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.30573,
+        "balance": 9958.29
+      },
+      {
+        "n": 20,
+        "wins": 7,
+        "win_pct": 35,
+        "mean_r": -0.102004,
+        "total_r": -2.040076,
+        "net_usd": -88.92,
+        "pf": 0.532799,
+        "max_drawdown_pct": 1.10835,
+        "gaps": 0,
+        "decision": "YETERSİZ ÖRNEKLEM (N<30)",
+        "cost": 25.53,
+        "worst": 4,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.12725,
+        "balance": 9911.08
+      },
+      {
+        "n": 12,
+        "wins": 4,
+        "win_pct": 33.333333,
+        "mean_r": -0.129592,
+        "total_r": -1.555105,
+        "net_usd": -23.88,
+        "pf": 0.841245,
+        "max_drawdown_pct": 0.7236,
+        "gaps": 0,
+        "decision": "YETERSİZ ÖRNEKLEM (N<30)",
+        "cost": 17.76,
+        "worst": 4,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 0.8508,
+        "balance": 9976.12
+      }
+    ],
+    {
+      "n": 38,
+      "wins": 17,
+      "win_pct": 44.736842,
+      "mean_r": -0.039349,
+      "total_r": -1.495271,
+      "net_usd": -87.97,
+      "pf": 0.723938,
+      "max_drawdown_pct": 1.178566,
+      "gaps": 0,
+      "decision": "ELE",
+      "cost": 45.14,
+      "worst": 4,
+      "overshoot": 0,
+      "day_breach": 0
+    }
+  ],
+  "SECICI": [
+    {
+      "n": 76,
+      "wins": 40,
+      "win_pct": 52.631579,
+      "mean_r": 0.286808,
+      "total_r": 21.797378,
+      "net_usd": 465.91,
+      "pf": 1.661926,
+      "max_drawdown_pct": 1.349442,
+      "gaps": 0,
+      "decision": "YENİ VERİDE SINANMALI",
+      "cost": 144.67,
+      "worst": 7,
+      "overshoot": 0,
+      "day_breach": 0,
+      "equity_dd": 1.74469,
+      "balance": 10465.91
+    },
+    [
+      {
+        "n": 76,
+        "wins": 40,
+        "win_pct": 52.631579,
+        "mean_r": 0.286808,
+        "total_r": 21.797378,
+        "net_usd": 465.91,
+        "pf": 1.661926,
+        "max_drawdown_pct": 1.349442,
+        "gaps": 0,
+        "decision": "YENİ VERİDE SINANMALI",
+        "cost": 144.67,
+        "worst": 7,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.74469,
+        "balance": 10465.91
+      },
+      {
+        "n": 33,
+        "wins": 16,
+        "win_pct": 48.484848,
+        "mean_r": 0.172138,
+        "total_r": 5.680552,
+        "net_usd": 127.59,
+        "pf": 1.406642,
+        "max_drawdown_pct": 0.838477,
+        "gaps": 0,
+        "decision": "YENİ VERİDE SINANMALI",
+        "cost": 61.05,
+        "worst": 4,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.23319,
+        "balance": 10127.59
+      },
+      {
+        "n": 28,
+        "wins": 13,
+        "win_pct": 46.428571,
+        "mean_r": 0.032596,
+        "total_r": 0.912699,
+        "net_usd": 25.55,
+        "pf": 1.081375,
+        "max_drawdown_pct": 1.076041,
+        "gaps": 0,
+        "decision": "YETERSİZ ÖRNEKLEM (N<30)",
+        "cost": 60.68,
+        "worst": 3,
+        "overshoot": 0,
+        "day_breach": 0,
+        "equity_dd": 1.34311,
+        "balance": 10025.55
+      }
+    ],
+    {
+      "n": 76,
+      "wins": 40,
+      "win_pct": 52.631579,
+      "mean_r": 0.286808,
+      "total_r": 21.797378,
+      "net_usd": 465.91,
+      "pf": 1.661926,
+      "max_drawdown_pct": 1.349442,
+      "gaps": 0,
+      "decision": "YENİ VERİDE SINANMALI",
+      "cost": 144.67,
+      "worst": 7,
+      "overshoot": 0,
+      "day_breach": 0
+    }
+  ],
+  "run": "397cea3b73a26abfd0bb46f0",
+  "code": "8a99ab98e0a2bb2890669cf1e13ecb76604d95bb83c9be5c1dafd570336b444a",
+  "digest": "f8ee9f5904490381f18a433764b00afee4d4ec337cd7017e86873e847b0c2514",
+  "source": {
+    "source": "train",
+    "symbol": "XAUUSD",
+    "m5": 283077,
+    "first_utc": "2022-01-02T23:05:00Z",
+    "last_utc": "2025-12-31T21:55:00Z",
+    "native": {
+      "H4": 0,
+      "H1": 0,
+      "M15": 0
+    },
+    "positive_m5_spreads": 0,
+    "applied_real": 0,
+    "applied_fallback": 283077,
+    "fallback": 0.2,
+    "spread_rule": "Önceki kapanmış bitişik M5 makası pozitifse kullanılır, yoksa 0,20.",
+    "discontinuities": 1078,
+    "sha256": "0773e7395a2c36a1cc878dabb5755c679f5fbe91876e7cda7fbe7047cce556a0",
+    "requested": [
+      "",
+      ""
+    ],
+    "gaps": 1078,
+    "missing": 137102,
+    "duplicates": 0,
+    "profile": "EU +2/+3 · 2025 ortak kesitte doğrulandı, diğer tarihler çıkarım"
+  },
+  "model": {
+    "validation": {
+      "brier": 0.250493,
+      "ece": 0.063803,
+      "bins": [
+        {
+          "n": 18,
+          "observed": 0.2778,
+          "prediction": 0.3588
+        },
+        {
+          "n": 43,
+          "observed": 0.4419,
+          "prediction": 0.4902
+        },
+        {
+          "n": 4,
+          "observed": 0.5,
+          "prediction": 0.652
+        }
+      ]
+    },
+    "base": {
+      "brier": 0.25,
+      "ece": 0.066667,
+      "bins": [
+        {
+          "n": 60,
+          "observed": 0.4333,
+          "prediction": 0.5
+        }
+      ]
+    },
+    "rule": {
+      "brier": 0.248803,
+      "ece": 0.068048,
+      "bins": [
+        {
+          "n": 60,
+          "observed": 0.4333,
+          "prediction": 0.5014
+        }
+      ]
+    },
+    "model": {
+      "brier": 0.265747,
+      "ece": 0.115194,
+      "bins": [
+        {
+          "n": 20,
+          "observed": 0.5,
+          "prediction": 0.3537
+        },
+        {
+          "n": 34,
+          "observed": 0.3824,
+          "prediction": 0.4773
+        },
+        {
+          "n": 6,
+          "observed": 0.5,
+          "prediction": 0.6262
+        }
+      ]
+    }
+  }
+}

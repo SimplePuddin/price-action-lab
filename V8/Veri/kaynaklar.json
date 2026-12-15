@@ -1,0 +1,30 @@
+{
+  "XAUUSD_TRAIN": {
+    "url": "https://www.kaggle.com/datasets/cjdfgg/xauusd-m5-data",
+    "version": 1,
+    "license": "CC0: Public Domain",
+    "author": "cjdfgg",
+    "source_sha256": "bc881408479872edc3128b320781c31e8dc860e7d7b95bfc5520abcb2446bd27",
+    "file_sha256": "0773e7395a2c36a1cc878dabb5755c679f5fbe91876e7cda7fbe7047cce556a0",
+    "rows": 283077,
+    "removed": 0,
+    "kept": 283077,
+    "clock": "Unspecified local series clock, no session features",
+    "first": "2022-01-03T01:05",
+    "last": "2025-12-31T23:55"
+  },
+  "XAUUSD_UTC": {
+    "url": "https://www.kaggle.com/datasets/orkadd/xauusd-5m-ohlcv-metals-historical-data",
+    "version": 2,
+    "license": "MIT",
+    "author": "Ork.ad | Financial Data Provider",
+    "source_sha256": "ef4718c0ecb093f75395e14f3c150e6f3fcc7e5cee58f6b1defe989bb1605bc1",
+    "file_sha256": "ad0bda6595423c55ed72e919ebfdba8fe5b11a2f06651961900818368922ccf3",
+    "rows": 35439,
+    "removed": 170,
+    "kept": 35269,
+    "clock": "UTC",
+    "first": "2026-01-04T23:00",
+    "last": "2026-07-03T17:05"
+  }
+}

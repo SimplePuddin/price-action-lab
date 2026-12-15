@@ -1,0 +1,562 @@
+PASS 1 UTC provenance and valid candles
+PASS 2 UTC signal and net balance regression
+PASS 3 UTC price, cash, slippage, spread and commission reconciliation
+PASS 4 UTC blocked future access, suffix mutation, prefix identity at 3 cuts
+PASS 5 UTC decision, next-open fill and settlement separated
+PASS 6 UTC memory uses prior eligible closes only
+PASS 7 UTC withheld block unread until freeze, locked decision unchanged
+PASS 8 V8 native signal fixture
+PASS 9 synthetic M1 grouping equals M5 decisions
+PASS 10 unobservable alternative exits stay missing
+PASS 11 TRAIN provenance and valid candles
+PASS 12 TRAIN signal and net balance regression
+PASS 13 TRAIN price, cash, slippage, spread and commission reconciliation
+PASS 14 TRAIN blocked future access, suffix mutation, prefix identity at 3 cuts
+PASS 15 TRAIN decision, next-open fill and settlement separated
+PASS 16 TRAIN memory uses prior eligible closes only
+PASS 17 TRAIN withheld block unread until freeze, locked decision unchanged
+PASS 18 ambiguous stop first and gap-through loss
+PASS 19 invalid inputs blocked
+ENGINE_PASS 19
+{
+  "UTC": {
+    "count": 35269,
+    "adaptive": {
+      "n": 23,
+      "net": -46.06,
+      "pf": 0.8210010881392816,
+      "drop": 0.01009431078810732,
+      "cost": 14.06,
+      "wins": 9,
+      "bad": 3,
+      "r": -0.05207578260869565,
+      "candidates": 30,
+      "cuts": 0,
+      "open": false
+    },
+    "baseline": {
+      "n": 23,
+      "net": -46.06,
+      "pf": 0.8210010881392816,
+      "drop": 0.01009431078810732,
+      "cost": 14.06,
+      "wins": 9,
+      "bad": 3,
+      "r": -0.05207578260869565,
+      "candidates": 30,
+      "cuts": 0,
+      "open": false
+    },
+    "stress": {
+      "n": 23,
+      "net": -37.04,
+      "pf": 0.848995067063476,
+      "drop": 0.010412926033212954,
+      "cost": 26.64,
+      "wins": 9,
+      "bad": 3,
+      "r": -0.07344869565217388,
+      "candidates": 30,
+      "cuts": 0,
+      "open": false
+    },
+    "rule": "V8 temel",
+    "low": true,
+    "validFrom": 1776908700,
+    "examFrom": 1780007400,
+    "rank": [
+      {
+        "id": 0,
+        "fit": {
+          "n": 15,
+          "net": -0.1,
+          "pf": 0.9993600409573786,
+          "drop": 0.008053000000000065,
+          "cost": 8.88,
+          "wins": 6,
+          "bad": 3,
+          "r": 0.06867486666666665
+        },
+        "check": {
+          "n": 2,
+          "net": -10.22,
+          "pf": 0.5333333333333333,
+          "drop": 0.002187445064165019,
+          "cost": 1.85,
+          "wins": 1,
+          "bad": 0,
+          "r": -0.1628175
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      },
+      {
+        "id": 1,
+        "fit": {
+          "n": 8,
+          "net": 82.33,
+          "pf": 2.2854020296643243,
+          "drop": 0.00393700000000008,
+          "cost": 4.44,
+          "wins": 5,
+          "bad": 1,
+          "r": 0.628588625
+        },
+        "check": {
+          "n": 1,
+          "net": 13.7,
+          "pf": null,
+          "drop": 0,
+          "cost": 0.74,
+          "wins": 1,
+          "bad": 0,
+          "r": 0.811611
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      },
+      {
+        "id": 2,
+        "fit": {
+          "n": 10,
+          "net": 1.84,
+          "pf": 1.0198169089929996,
+          "drop": 0.006576000000000022,
+          "cost": 6.66,
+          "wins": 4,
+          "bad": 3,
+          "r": 0.06531860000000002
+        },
+        "check": {
+          "n": 2,
+          "net": -10.22,
+          "pf": 0.5333333333333333,
+          "drop": 0.002187445064165019,
+          "cost": 1.85,
+          "wins": 1,
+          "bad": 0,
+          "r": -0.1628175
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      },
+      {
+        "id": 3,
+        "fit": {
+          "n": 8,
+          "net": -40.7,
+          "pf": 0.5586162021472725,
+          "drop": 0.00551697280456917,
+          "cost": 5.55,
+          "wins": 2,
+          "bad": 3,
+          "r": -0.258665125
+        },
+        "check": {
+          "n": 2,
+          "net": -10.22,
+          "pf": 0.5333333333333333,
+          "drop": 0.002187445064165019,
+          "cost": 1.85,
+          "wins": 1,
+          "bad": 0,
+          "r": -0.1628175
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      },
+      {
+        "id": 4,
+        "fit": {
+          "n": 8,
+          "net": 36.47,
+          "pf": 1.4769814281977502,
+          "drop": 0.005178000000000065,
+          "cost": 5.92,
+          "wins": 4,
+          "bad": 2,
+          "r": 0.36013387500000005
+        },
+        "check": {
+          "n": 0,
+          "net": 0,
+          "pf": null,
+          "drop": 0,
+          "cost": 0,
+          "wins": 0,
+          "bad": 0,
+          "r": null
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      },
+      {
+        "id": 5,
+        "fit": {
+          "n": 15,
+          "net": 24.4,
+          "pf": 1.1596127428534047,
+          "drop": 0.004978000000000066,
+          "cost": 8.88,
+          "wins": 7,
+          "bad": 3,
+          "r": 0.14609540000000004
+        },
+        "check": {
+          "n": 3,
+          "net": 16.94,
+          "pf": 1.77351598173516,
+          "drop": 0.0021815269493287706,
+          "cost": 2.59,
+          "wins": 2,
+          "bad": 0,
+          "r": 0.4210373333333333
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      },
+      {
+        "id": 6,
+        "fit": {
+          "n": 15,
+          "net": 26.62,
+          "pf": 1.1703570971457824,
+          "drop": 0.008053000000000065,
+          "cost": 8.88,
+          "wins": 6,
+          "bad": 3,
+          "r": 0.16772840000000003
+        },
+        "check": {
+          "n": 2,
+          "net": -10.22,
+          "pf": 0.5333333333333333,
+          "drop": 0.002187445064165019,
+          "cost": 1.85,
+          "wins": 1,
+          "bad": 0,
+          "r": -0.1628175
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": null
+      }
+    ],
+    "exam": [
+      {
+        "mult": 1,
+        "n": 6,
+        "net": -35.74,
+        "pf": 0.5485093481556342,
+        "drop": 0.007915999999999986,
+        "cost": 3.33,
+        "wins": 2,
+        "bad": 0,
+        "r": -0.31703849999999995,
+        "open": false
+      },
+      {
+        "mult": 2,
+        "n": 6,
+        "net": -39.07,
+        "pf": 0.519906610960924,
+        "drop": 0.008138000000000102,
+        "cost": 6.66,
+        "wins": 2,
+        "bad": 0,
+        "r": -0.33653000000000005,
+        "open": false
+      }
+    ]
+  },
+  "TRAIN": {
+    "count": 283077,
+    "adaptive": {
+      "n": 224,
+      "net": 74.57,
+      "pf": 1.0361131289650827,
+      "drop": 0.04389870613120879,
+      "cost": 364.45,
+      "wins": 93,
+      "bad": 0,
+      "r": 0.012447531249999982,
+      "candidates": 311,
+      "cuts": 73,
+      "open": false
+    },
+    "baseline": {
+      "n": 228,
+      "net": 109.88,
+      "pf": 1.0433403805496828,
+      "drop": 0.051009773495761426,
+      "cost": 432.53,
+      "wins": 95,
+      "bad": 0,
+      "r": 0.022234885964912264,
+      "candidates": 311,
+      "cuts": 0,
+      "open": false
+    },
+    "stress": {
+      "n": 95,
+      "net": -65.92,
+      "pf": 0.9316572494945831,
+      "drop": 0.0226968521189038,
+      "cost": 210.9,
+      "wins": 40,
+      "bad": 0,
+      "r": -0.013233873684210492,
+      "candidates": 311,
+      "cuts": 11,
+      "open": false
+    },
+    "rule": "Sakin piyasa",
+    "low": false,
+    "validFrom": 1716800700,
+    "examFrom": 1741876800,
+    "rank": [
+      {
+        "id": 2,
+        "fit": {
+          "n": 37,
+          "net": 157.22,
+          "pf": 1.3771710968237219,
+          "drop": 0.0132579293894528,
+          "cost": 106.93,
+          "wins": 18,
+          "bad": 0,
+          "r": 0.17986237837837837
+        },
+        "check": {
+          "n": 39,
+          "net": 88.97,
+          "pf": 1.2153820083276845,
+          "drop": 0.012026000000000021,
+          "cost": 85.1,
+          "wins": 16,
+          "bad": 0,
+          "r": 0.08504658974358972
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": 88.97
+      },
+      {
+        "id": 3,
+        "fit": {
+          "n": 40,
+          "net": 42.56,
+          "pf": 1.1279846033559875,
+          "drop": 0.013218449681433346,
+          "cost": 78.44,
+          "wins": 17,
+          "bad": 0,
+          "r": 0.02491267499999999
+        },
+        "check": {
+          "n": 21,
+          "net": 63.6,
+          "pf": 1.4044772322564232,
+          "drop": 0.00971800000000021,
+          "cost": 29.23,
+          "wins": 8,
+          "bad": 0,
+          "r": 0.06211833333333337
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": 63.6
+      },
+      {
+        "id": 0,
+        "fit": {
+          "n": 100,
+          "net": 64.04,
+          "pf": 1.0664770486017403,
+          "drop": 0.03217495020612333,
+          "cost": 209.42,
+          "wins": 44,
+          "bad": 0,
+          "r": -0.005614730000000044
+        },
+        "check": {
+          "n": 67,
+          "net": 46.82,
+          "pf": 1.0744356120826706,
+          "drop": 0.01794523421812416,
+          "cost": 107.67,
+          "wins": 25,
+          "bad": 0,
+          "r": -0.0020494477611940533
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": 46.82
+      },
+      {
+        "id": 1,
+        "fit": {
+          "n": 64,
+          "net": -13.53,
+          "pf": 0.9798327594687658,
+          "drop": 0.027433640419762838,
+          "cost": 134.68,
+          "wins": 27,
+          "bad": 0,
+          "r": -0.07138156250000002
+        },
+        "check": {
+          "n": 48,
+          "net": 45.72,
+          "pf": 1.1093622924939002,
+          "drop": 0.008942439165213686,
+          "cost": 75.48,
+          "wins": 19,
+          "bad": 0,
+          "r": 0.02285495833333337
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": 45.72
+      },
+      {
+        "id": 4,
+        "fit": {
+          "n": 59,
+          "net": -55.78,
+          "pf": 0.9146363858961801,
+          "drop": 0.028460193632744026,
+          "cost": 129.87,
+          "wins": 23,
+          "bad": 0,
+          "r": -0.06842706779661015
+        },
+        "check": {
+          "n": 38,
+          "net": 27.02,
+          "pf": 1.069034236075626,
+          "drop": 0.010704000000000087,
+          "cost": 68.08,
+          "wins": 14,
+          "bad": 0,
+          "r": 0.01986078947368424
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": 27.02
+      },
+      {
+        "id": 6,
+        "fit": {
+          "n": 99,
+          "net": 84.3,
+          "pf": 1.0839992825684057,
+          "drop": 0.03224179663251725,
+          "cost": 213.86,
+          "wins": 42,
+          "bad": 0,
+          "r": 0.0077496161616161605
+        },
+        "check": {
+          "n": 66,
+          "net": 12.92,
+          "pf": 1.0203907704933555,
+          "drop": 0.017256050066342496,
+          "cost": 107.3,
+          "wins": 24,
+          "bad": 0,
+          "r": -0.04251281818181819
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": 12.92
+      },
+      {
+        "id": 5,
+        "fit": {
+          "n": 99,
+          "net": -72.13,
+          "pf": 0.9202472302691233,
+          "drop": 0.03504292502403111,
+          "cost": 196.84,
+          "wins": 44,
+          "bad": 0,
+          "r": -0.051174373737373796
+        },
+        "check": {
+          "n": 67,
+          "net": -61.79,
+          "pf": 0.8918071825042462,
+          "drop": 0.015490729646244381,
+          "cost": 101.75,
+          "wins": 25,
+          "bad": 0,
+          "r": -0.09352982089552235
+        },
+        "open": [
+          false,
+          false
+        ],
+        "score": -61.79
+      }
+    ],
+    "exam": [
+      {
+        "mult": 1,
+        "n": 48,
+        "net": 7.23,
+        "pf": 1.0124723985647255,
+        "drop": 0.03110492015716895,
+        "cost": 64.75,
+        "wins": 18,
+        "bad": 0,
+        "r": 0.024090979166666703,
+        "open": false
+      },
+      {
+        "mult": 2,
+        "n": 38,
+        "net": 51.44,
+        "pf": 1.1202318623784593,
+        "drop": 0.01958161549566395,
+        "cost": 85.84,
+        "wins": 15,
+        "bad": 0,
+        "r": 0.061828710526315764,
+        "open": false
+      }
+    ]
+  }
+}

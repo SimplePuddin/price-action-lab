@@ -1,0 +1,18 @@
+{
+  "version": 4.0,
+  "zip": "cf3ea88c2cc11412ed880daf6d3f23f966d15ffc8cb98cdc9393c21e6ec7f8f3",
+  "plan": "01c1621045f8f6977f7f5c0a6e397ccdbb9c73a3cc30ba932b5090bdee2cbda9",
+  "platform": "linux",
+  "checks": [
+    "desktop",
+    "legacy",
+    "regression",
+    "research",
+    "javascript",
+    "mock_stream"
+  ],
+  "classic_compat_ms": 15000,
+  "windows": "unverified",
+  "live_mt5": "unverified",
+  "result": "PASS"
+}

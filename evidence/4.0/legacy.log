@@ -1,0 +1,113 @@
+ENV 3.12.16 linux Chromium 143.0.7499.0 Lab 4.0
+PASS version-specific navigation
+PASS research module initial route
+PASS diagnostic separation
+PASS stop at decision before fill
+PASS next open execution
+PASS single day walk
+PASS chronological full archive
+PASS history CSV
+PASS regime report
+PASS news windows
+PASS risk comparison
+PASS post-close alternatives
+PASS 7 strategy variants
+PASS withheld evaluation not run
+PASS frozen test and costs
+PASS decision receipt
+PASS newer CSV with frozen file
+PASS reproduce complete ledger
+PASS research receipt
+PASS 2199 candle completion clearly shown
+PASS one click replaces finished simulation
+PASS one click JSON
+PASS one click CSV
+PASS full 4-year compressed training series
+PASS 2022-25 fixed split
+PASS isolated archive wallet first
+PASS offline ledger export
+PASS archive cost stress
+PASS XAUUSD archive OHLC
+PASS nonempty chart pixels
+PASS offline demo setup instructions
+PASS EURUSD archive OHLC
+PASS export CSV all archive rows
+PASS missing volume and spread remain missing
+PASS malformed OHLC rejected
+PASS archive gap count
+PASS gap report CSV
+PASS sort and duplicate detection
+PASS conflicting timestamp refused
+PASS no false local telemetry offline
+PASS US and UK independent DST
+PASS Tokyo lunch and Sunday excluded
+PASS paired event windows require contiguous data
+PASS external event CSV
+PASS replay warm-up
+PASS no open bar leakage
+PASS export closed prefix only
+PASS all speed ratios
+PASS playback timer paused
+PASS other views also limited to replay cutoff
+PASS restore complete data
+PASS all nine alternative paths including hold
+PASS ambiguous stop-first and costs
+PASS gap through stop charged
+PASS gap and insufficient future excluded
+PASS blind trial pending
+PASS duplicate trial prevented
+PASS result visible at horizon
+PASS blind experiment export
+PASS re-hidden after rewind
+PASS net R, drawdown, Brier, Wilson reference
+PASS non-overlap baseline
+PASS overlap rejected
+PASS technical score not treated as probability
+PASS explicit probability mode and cost-aware success
+PASS ledger roundtrip
+PASS V8 original audit totals and archive separation
+PASS V8 risk denominator and fees
+PASS V8 archive refused on PA8 route
+PASS V8 setup parity baseline
+PASS V8 no future signals
+PASS all archive decisions match M5 cutoffs
+PASS V8 report export
+PASS V8 candidate export
+PASS V8 decision to replay
+PASS V8 replay conceals full journal
+PASS V8 aligned two-hour alternative
+PASS PA8 seven gates kept
+PASS archive upload clears earlier results
+PASS malformed event sequence rejected
+PASS open position excluded from realized statistics
+PASS mobile layout 9
+PASS mobile layout 8
+PASS mobile layout 7
+PASS mobile layout 6
+PASS mobile layout 5
+PASS mobile layout 4
+PASS mobile layout 3
+PASS mobile layout 2
+PASS mobile layout 1
+PASS mobile layout 0
+Arayüz okunamadı • BASLA.html FileNotFoundError
+BASLA.html yerine paket içindeki yedek arayüz açıldı.
+PASS backup dashboard opened when primary missing
+PASS loopback + simulated demo terminal
+PASS clock offset visible
+PASS redacted clock evidence
+PASS HTTP tick export
+PASS history request and progress
+PASS guardian alert visible
+PASS local opt-in PA8 auto reader
+PASS stop releases server CSV cache and marks data as cached
+PASS independent wallet starts
+PASS independent wallet survives reload
+PASS user pause from browser
+PASS resume preserves capital
+PASS active simulated position in dashboard
+PASS manual next tick close exported and labeled
+PASS manual exit excluded
+PASS explicit shutdown
+PASS no JS exceptions []
+BROWSER_PASS 109

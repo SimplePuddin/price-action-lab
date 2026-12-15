@@ -24,3 +24,16 @@ Deney_*.json
 Lab_*.json
 Kapanis*.csv
 kapanis*.csv
+# Private/local inputs, original archives and generated front end
+*.csv.gz
+*.zip
+V8/Kanit/
+samples/data.json
+samples/*.csv
+legacy/
+packaging/
+runtime/
+BASLA.html
+bridge/panel.gz
+SHA256.txt
+!evidence/4.0/*.log

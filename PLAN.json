@@ -1,0 +1,9 @@
+{
+ "id":"PA-XAU-20261215-A","historical":"exploration","capital":10000,"fee":7,"slip":0.05,"fallback":0.2,
+ "risk_pct":0.25,"daily_pct":0.5,"costs":[1,1.5,2],"split":[0.6,0.8],"purge":"end strictly before boundary",
+ "window":"UTC month, first window warmup; quarter for >730 days; 4 equal blocks for <270 days",
+ "policies":["BASELINE_2R","BE_1R","BE_1_5R","PARTIAL_1R_50_BE","EXTENDED_TIME_4H","ATR_15","TRAIL","TARGET_15"],
+ "selection":{"min_history":5,"memory_min":5,"k":12,"radius":3.5,"model_min":[60,25,25],"max_ece":0.12,"brier_gain":0.005},
+ "gate":{"candidates":3,"min_trades":160,"min_weeks":26,"min_days":180,"max_equity_dd":0.06,"win_months":0.55,"alpha":0.05,"resamples":2000,"seed":42,"max_loss_chain":9,"stress_min_r":0,"max_gap_seconds":60,"recheck_days":90,"expiry_days":365},
+ "rule":"one precommitted forward evaluation per epoch, simultaneous week resampling, positive lower bound net R and net USD excess vs reference at alpha/(2*3), all cost stresses positive; no promotion from history"
+}

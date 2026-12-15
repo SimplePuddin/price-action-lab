@@ -1,0 +1,83 @@
+{
+  "PriceAction_Lab_3_1.zip": {
+    "sha256": "a6c09639574936eacdd1b8aab76fcca674737650c8d65a68d4f7b08a3e3d054d",
+    "bytes": 23183895,
+    "files": 75,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_3_2.zip": {
+    "sha256": "dbe53581bb08a32b5643d0dadb9b289cad02446c3288c65f63f2669c629ba2b2",
+    "bytes": 23185446,
+    "files": 76,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_3_3.zip": {
+    "sha256": "675559fe6ad2ce82ecc09ee8d2899128605ab4efd81cad4012105d3d09bd5fa8",
+    "bytes": 23187428,
+    "files": 77,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_3_4.zip": {
+    "sha256": "55ff921cdcbdf001c1eabfcfa41e03581048af8c1f6f33de215cabd8fd246f83",
+    "bytes": 23190404,
+    "files": 78,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_3_5.zip": {
+    "sha256": "7cd366c7817ef12cb539b393468ed12c1611d0df8df54de08098ef491ab7b643",
+    "bytes": 23194282,
+    "files": 80,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_3_6.zip": {
+    "sha256": "0d340e3a0cd07fd4696e959f5dc834edb0f1ebd761799a6b5d473e250befd260",
+    "bytes": 23197855,
+    "files": 81,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_3_7.zip": {
+    "sha256": "c802d4576d6752443cfbecbd0b195865ff7fd3896f4eb46dc7d5182df9687596",
+    "bytes": 23205864,
+    "files": 83,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_4_0.zip": {
+    "sha256": "cf3ea88c2cc11412ed880daf6d3f23f966d15ffc8cb98cdc9393c21e6ec7f8f3",
+    "bytes": 23212348,
+    "files": 84,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  },
+  "PriceAction_Lab_4_0_Kaynak_Kod.zip": {
+    "sha256": "55022dd3fdc5097bc3a5c27317178342ed54000bd9f5be4a8c7e76fb99cb57cb",
+    "bytes": 36631825,
+    "files": 137,
+    "crc": "PASS",
+    "manifest": "PASS",
+    "python_pe": "AMD64",
+    "order_calls": 0
+  }
+}

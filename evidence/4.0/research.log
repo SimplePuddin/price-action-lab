@@ -1,0 +1,54 @@
+PASS Kiraz cannot be selected
+PASS Limon archive only
+PASS no order API
+PASS EU winter/summer boundaries
+PASS ambiguous gap rejected
+PASS UTC not shifted, no spread leak after gap
+PASS duplicate blocked
+PASS frozen plan available
+PASS UTC archive fingerprint
+PASS wallet isolation
+PASS hand calculation with costs
+PASS complete deterministic replay
+PASS FAZ3 full ledger
+PASS no changed prefix when future is replaced
+PASS registry check at runtime
+PASS JS Python same UTC decisions, entry, exit, balance to 1e-5
+JS vs Python decision reasons [(1768398300, 'Giriş', 'Kurallar ve risk uygun'), (1768896000, 'Giriş', 'Kurallar ve risk uygun'), (1768903200, 'Giriş', 'Kurallar ve risk uygun'), (1769067000, 'Giriş', 'Kurallar ve risk uygun'), (1769067900, 'Açık işlem', 'Açık pozisyon'), (1770650100, 'Giriş', 'Kurallar ve risk uygun'), (1771579800, 'Giriş', 'Kurallar ve risk uygun'), (1771591500, 'Giriş', 'Kurallar ve risk uygun'), (1771856100, 'Giriş', 'Kurallar ve risk uygun'), (1773758700, 'Giriş', 'Kurallar ve risk uygun'), (1773907200, 'Risk bütçesi', 'Bütçe 0,01 lot için yetersiz'), (1773921600, 'Giriş', 'Kurallar ve risk uygun'), (1773924300, 'Risk bütçesi', 'Bütçe 0,01 lot için yetersiz'), (1774249200, 'Risk bütçesi', 'Bütçe 0,01 lot için yetersiz'), (1774259100, 'Risk bütçesi', 'Bütçe 0,01 lot için yetersiz'), (1774336500, 'Risk bütçesi', 'Bütçe 0,01 lot için yetersiz'), (1774854000, 'Giriş', 'Kurallar ve risk uygun'), (1774968300, 'Giriş', 'Kurallar ve risk uygun'), (1775049300, 'Giriş', 'Kurallar ve risk uygun'), (1776177900, 'Giriş', 'Kurallar ve risk uygun'), (1776417300, 'Giriş', 'Kurallar ve risk uygun'), (1779710400, 'Giriş', 'Kurallar ve risk uygun'), (1779712200, 'Açık işlem', 'Açık pozisyon'), (1779810300, 'Giriş', 'Kurallar ve risk uygun'), (1780300800, 'Giriş', 'Kurallar ve risk uygun'), (1780490700, 'Giriş', 'Kurallar ve risk uygun'), (1781093700, 'Giriş', 'Kurallar ve risk uygun'), (1781264700, 'Giriş', 'Kurallar ve risk uygun'), (1781858700, 'Giriş', 'Kurallar ve risk uygun'), (1782483300, 'Giriş', 'Kurallar ve risk uygun')]
+PASS future closures ignored
+PASS earlier regime selection
+PASS chaos abstention
+PASS memory excludes duplicates and unavailable labels
+PASS thin memory abstains
+PASS exit matrix 8 x 2 and full stress
+PASS independent reference accounting
+PASS intrabar orders differ
+PASS gap first available quote
+PASS whole unit partial exit
+PASS point-in-time news and revisions
+PASS local exchange summer time
+PASS absent volume/calendar remain missing
+PASS logistic direction
+PASS crossing label purged
+PASS no unqualified percent or activation
+PASS race registry
+PASS same signal not pooled
+PASS contract check
+PASS once-only forward entry
+PASS independent pause
+PASS monitor open trades during pause
+PASS independent reset and archival
+PASS persisted recovery
+PASS stale quote rejected
+PASS no backdated fills after disconnect
+PASS no historical promotion
+PASS negative stress fails even if other results positive
+PASS synthetic gate supported candidate
+PASS rollback only to another confirmed candidate
+PASS drawdown locks main without erasing its loss
+PASS TR quiet hours midnight
+PASS synthetic opportunity emitted once
+PASS restart cannot replay signal
+PASS sleep recovery no new trade
+PASS clock skew blocks entries
+PASS complete decision schedule

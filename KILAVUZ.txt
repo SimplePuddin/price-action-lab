@@ -1,0 +1,31 @@
+PRICEACTION RESEARCH LAB • Windows 11 x64
+
+1. Arşivi yeni, yazılabilir bir klasöre tamamen ayıkla. Önceki klasörün üzerine yazma.
+2. BASLA.cmd dosyasına çift tıkla. Gömülü Python 3.12.10 x64 kullanılır. İnternet ve MT5 gerekmez. Açılan yerel pencereyi küçültebilirsin. Tarayıcı açılmazsa penceredeki yerel bağlantıyı aç.
+3. Araştırma bölümünde 4 yıllık deneyi başlat. İlk ekran ve sonuç kartlarındaki sayılar sanaldır. UTC ve tarih aralığını kontrol et. Durdurmak için Duraklat, kaldığın yerden sürdürmek için Devam et. Aynı düğmeyle baştan çalıştırabilirsin.
+4. Bir strateji seç. Kararlar ve Dönemler sekmelerini incele. JSON indir ile kayıt al. Deney kaydı ve veri seçeneklerinden Kaydı aç. Eski 3.0.1 kayıtları sadece okunur. Klasik Tarihsel eğitim sekmesinde orijinal dosya saatleri kullanılır. BASLA.html tek başına yalnız bu klasik ekranı açar.
+5. Hizmeti kapatmak için yerel pencerede Ctrl+C. İsteğe bağlı MT5_BASLAT.cmd ayrı bir açılıştır. Önce MT5 masaüstünde demo hesabına bağlan. İlk demo açılışında internet üzerinden SHA-256 denetimli MetaTrader5 5.0.6231 ve NumPy 2.2.6 indirilir. XAUUSD ve EURUSD adlarını gerekirse LAB_SYMBOL_XAUUSD ve LAB_SYMBOL_EURUSD ortam değişkenleriyle ayarla. Algoritmik işlem izni ve hesap şifresi istenmez.
+
+Yerel CSV UTF-8 ve virgülle ayrılmış olmalı. İlk satır clock,open,high,low,close,spread veya symbol,frame,t,o,h,l,c,ticks,real,spread. UTC mum açılışı, XAUUSD M5, artan sıra. Örnek zaman 2026-01-14T12:05Z. Saat belirsizse yükleme. Makas USD/ons. Kaynakta makas yoksa tarihsel varsayım 0,20. Her yönde 0,05 kayma, toplam lot komisyonu 7 USD. Klasik ekran, yeni motor ve yerel kayıt birbirinden ayrıdır.
+
+Güncelleme için önce eski süreci kapat. Klasörün tamamını yedekle. Yalnız uyumlu 2.1.1 veya 3.0.1 kayıtları için veri_21 klasörünün kopyasını ilk açılıştan önce yeni klasöre al. Aynı veritabanını iki sürece bağlama. Önceki açık işlem yalnız kayıtlı kapanış koşulları için izlenir. Eski sürüme dönmek için yeni hizmeti kapatıp eski yedeği kendi klasöründe başlat. Deney JSON dosyalarını ayrı sakla. Çalışan uygulamanın veri_21 dizini kişiseldir. Başkalarına iletme.
+
+3.2  Piyasa sekmesinde seçicinin aynı rejimdeki son 30 uygun kapanışa göre nasıl davrandığını incele. Sabit adaylar ve seçici her maliyette yeniden başlar. Az veriyle giriş yapmak zorunlu değildir.
+
+3.3  Hafıza sekmesi benzer örnekleri ve hafızanın seçiciye etkisini gösterir. Uzaklık küçüldükçe benzerlik artar. Örneklerin sonuçları karar öncesinde kesinleşmiş olmalıdır.
+
+3.4  Çıkışlar. Sabit girişlerle eşleştirmede ortak tamamlanmış örnekler, tam oynatmada her politikaya ait ayrı bütçeler kullanılır. Seçimi son bölümden önce dondur.
+
+3.5  Takvim için Deney kaydı ve veri seçenekleri bölümünü aç. CSV başlıkları
+utc,event,known_at,impact,released_at,actual,revision_at,revised
+UTC saatleri ISO biçiminde yaz. İlk iki alan zorunlu. known_at yoksa haber en erken olay anında bilinir. high yüksek etki, holiday ise event sütununda Tokyo, Londra veya New York ve utc sütununda tatil tarihi bekler. Tarihsel seans istatistikleri gözlemdir. Takvim yüklenmezse haber kapsamı yoktur.
+
+3.6  Model sekmesi yerel lojistik regresyonu karşılaştırır. Tahminler keşif amaçlıdır. Eğitim bölümünde ölçekleme, doğrulamada düzenlileştirme seçimi, sınavda kalibrasyon ve ayrı maliyet muhasebesi yapılır.
+
+3.7  BASLA.cmd ile Araştırma ekranında Demo fiyatlarını bağla düğmesini kullan. Windows 11 x64 gerekir. İlk kullanımda yalnız fiyat okuyucusunun bağımlılıkları indirilir. Sonra Gölgeleri başlat seçeneğini kullan. Bağımsız hesaplar aynı piyasa olayını gördükleri için kapanış adetleri toplanarak kanıt sayılmaz. Beklet yeni girişleri engeller, çıkışları çalıştırır. Sıfırla ilgili cüzdanın kapanmış geçmişini arşivler. Ana cüzdan geçişi yoktur.
+
+4.0  Yeni veri deneyi
+• BASLA.cmd → Demo fiyatlarını bağla → Gölgeleri başlat. Gölge işlemleri ayrı simülasyonlardır. İlk veri doğrulaması ve yeni M15 kapanışı beklenir. Kayıt ve fiyat taraması için tarayıcı sekmesini kapatabilirsin. Siyah yerel hizmet penceresini açık tut. Yeniden bağlanmak için o penceredeki adresi kullan. Bilgisayar kapalıyken veya uykudayken kayıt yapılamaz.
+• Sinyal yoksa BEKLE kalır. Ana cüzdan yeni veri koşulları geçilene kadar işlem açmaz. 3 adayın her birinde en az 160 geçerli işlem, 26 ayrı hafta ve ilk giriş ile son çıkış arasında 180 gün aranır. Bu süre bir teslim veya başarı vaadi değildir. Tek seferlik dönem karşılaştırması, haftalık yeniden örnekleme, 3 maliyet, pozitif aylarda en az %55, en çok %6 varlık düşüşü ve 9 ardışık kayıpta durma ayrıca değerlendirilir. Geçmişte görülen sonuçlar bu sayaca girmez.
+• Bildirim için onaylı sanal stratejiden en az 80 puanlı giriş gerekir. Varsayılan sessiz saatler 22–08 TR. Aynı başlangıç ve bitiş sessizliği kapatır. Risk düşüşünde girişler kilitlenir. Uygun başka onaylı kural yoksa sistem bekler. Ana cüzdanda onayın azami süresi 365 gündür.
+• Yapı yoksa veya veri eksikse sonraki kapanışı bekle. Geçmiş takvim CSV’si canlı haber akışı sağlamaz. Sürekli mod MT5 fiyatlarını okur. Bağlantı koptuğunda aradaki fiyat yolu bilinmez. Bu işlemler sonuçlarda kesintili olarak kalır. Gerçek Windows terminali ve masaüstü bildirimi ayrıca yerinde doğrulanmalıdır.

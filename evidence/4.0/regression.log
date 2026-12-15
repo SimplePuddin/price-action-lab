@@ -1,0 +1,10 @@
+.İki sembol için ölçülen fark +0 saat. Kayıt zamanı UTC.
+.........................................Arayüz okunamadı • BASLA.html ValueError
+BASLA.html yerine paket içindeki yedek arayüz açıldı.
+.Arayüz okunamadı • BASLA.html FileNotFoundError
+Arayüz okunamadı • panel.gz FileNotFoundError
+.............................................
+----------------------------------------------------------------------
+Ran 88 tests in 1.442s
+
+OK

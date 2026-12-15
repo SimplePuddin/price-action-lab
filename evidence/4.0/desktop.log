@@ -1,0 +1,9 @@
+PASS single instance
+143.0.7499.0
+PASS new dashboard
+PASS 4y, pause/resume, 283077 bars, 219 reference trades, export
+PASS all analytical tabs and small screen
+PASS report reopen, restricted candidate blocked, old clock view
+PASS invalid input, visible error
+PASS error recovery and UTC regression
+PASS clean shutdown

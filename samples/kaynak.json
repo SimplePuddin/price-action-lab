@@ -1,0 +1,30 @@
+{
+  "XAUUSD": {
+    "url": "https://www.kaggle.com/datasets/orkadd/xauusd-5m-ohlcv-metals-historical-data",
+    "version": 2,
+    "license": "MIT",
+    "author": "Ork.ad | Financial Data Provider",
+    "source_sha256": "ef4718c0ecb093f75395e14f3c150e6f3fcc7e5cee58f6b1defe989bb1605bc1",
+    "file_sha256": "ad0bda6595423c55ed72e919ebfdba8fe5b11a2f06651961900818368922ccf3",
+    "rows": 35439,
+    "removed": 170,
+    "kept": 35269,
+    "clock": "UTC",
+    "first": "2026-01-04T23:00",
+    "last": "2026-07-03T17:05"
+  },
+  "EURUSD": {
+    "url": "https://www.kaggle.com/datasets/orkadd/eurusd-5m-ohlcv-forex-historical-data",
+    "version": 3,
+    "license": "MIT",
+    "author": "Ork.ad | Financial Data Provider",
+    "source_sha256": "7af751483443bf2a48f44abc0bc33a21f4e3e8cd15e70826f87283e257adc569",
+    "file_sha256": "fc8f7daa5aede6f8aee392452ce96a1d3681c1cf6a0b8a821a692a03a7902bda",
+    "rows": 37401,
+    "removed": 1071,
+    "kept": 36330,
+    "clock": "UTC",
+    "first": "2026-01-04T22:05",
+    "last": "2026-07-03T20:55"
+  }
+}

@@ -1,0 +1,15 @@
+PASS offline startup preserves existing legacy wallet
+PASS scan started
+PASS closed browser + SQLite M5, recovered LONG
+PASS no main opening on discovery
+PASS shadow ledger while browser closed
+PASS dashboard restores history
+PASS matched shadow comparison
+PASS legacy wallet offers no entry controls
+PASS quiet hours saved
+PASS paused at dashboard
+PASS old wallet start blocked
+PASS Kiraz blocked at handler
+PASS mobile forward no overflow
+PASS shutdown via button
+PASS no dashboard exceptions

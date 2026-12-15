@@ -1,0 +1,77 @@
+{
+  "overlap": 34548,
+  "first": "2025-07-07T15:15:00Z",
+  "last": "2025-12-31T21:55:00Z",
+  "equal": 34548,
+  "mismatches": 0,
+  "ratio": 1.0,
+  "mt5": {
+    "source": "csv",
+    "symbol": "XAUUSD",
+    "m5": 99999,
+    "first_utc": "2025-07-07T15:15:00Z",
+    "last_utc": "2026-12-14T23:05:00Z",
+    "native": {
+      "H4": 0,
+      "H1": 0,
+      "M15": 0
+    },
+    "positive_m5_spreads": 95317,
+    "applied_real": 94926,
+    "applied_fallback": 5073,
+    "fallback": 0.2,
+    "spread_rule": "Önceki kapanmış bitişik M5 makası pozitifse kullanılır, yoksa 0,20.",
+    "discontinuities": 406,
+    "sha256": "3d5918dac671019eb47853b59ca1c2a1eac081107f6177d1527a1f1cad4f5528",
+    "requested": [
+      "",
+      ""
+    ],
+    "gaps": 406,
+    "missing": 51296,
+    "duplicates": 0,
+    "profile": "Kullanıcı beyanı UTC"
+  },
+  "archive": {
+    "source": "train",
+    "symbol": "XAUUSD",
+    "m5": 283077,
+    "first_utc": "2022-01-02T23:05:00Z",
+    "last_utc": "2025-12-31T21:55:00Z",
+    "native": {
+      "H4": 0,
+      "H1": 0,
+      "M15": 0
+    },
+    "positive_m5_spreads": 0,
+    "applied_real": 0,
+    "applied_fallback": 283077,
+    "fallback": 0.2,
+    "spread_rule": "Önceki kapanmış bitişik M5 makası pozitifse kullanılır, yoksa 0,20.",
+    "discontinuities": 1078,
+    "sha256": "0773e7395a2c36a1cc878dabb5755c679f5fbe91876e7cda7fbe7047cce556a0",
+    "requested": [
+      "",
+      ""
+    ],
+    "gaps": 1078,
+    "missing": 137102,
+    "duplicates": 0,
+    "profile": "EU +2/+3 · 2025 ortak kesitte doğrulandı, diğer tarihler çıkarım"
+  },
+  "h4_count": 6,
+  "offsets_s": [
+    7200
+  ],
+  "aligned": 0,
+  "same_native_boundaries": 4,
+  "complete_native": 4,
+  "complete_utc": 5,
+  "utc_close_deltas": [
+    5.02,
+    -11.35,
+    17.88,
+    -7.93,
+    -1.46
+  ]
+}
